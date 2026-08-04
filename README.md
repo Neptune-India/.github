@@ -4,7 +4,7 @@
 </p>
 
 <h3 align="center">
-  Welcome to the official GitHub organization of **Neptune India**. Powering Innovation • Transforming Energy
+  Welcome to the official GitHub organization of Powering Innovation • Transforming Energy
 </h3>
 
 <p align="center">
@@ -15,7 +15,8 @@ Trusted for <strong>30+ Years</strong> in Power, Energy & Electrical Solutions.
 ## About Us
 
 With over **30 years of experience**, Neptune India is a trusted leader in **Power, Energy, and Electrical Solutions**. We are committed to delivering innovative, reliable, and high-quality engineering solutions that power critical infrastructure across India.
-With more than **7,000 successful projects**, Neptune has powered critical infrastructure including **Metro Rail**, **Airports**, **Parliament**, **AIIMS**, **IITs**, government institutions, and leading private enterprises.
+With more than **7,000 successful projects**, Neptune has powered critical infrastructure including government institutions, and leading private enterprises.
+
 ---
 
 ## 🚀 Business Units
